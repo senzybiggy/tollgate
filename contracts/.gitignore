@@ -1,0 +1,6 @@
+target/
+.env
+*.env
+.stellar/
+stellar-identity*.toml
+**/identity/*.toml

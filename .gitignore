@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+data/
+*.log
+.DS_Store
+contracts/target/
+contracts/.stellar/
+.fresh-test/
+demo/*.wav
+__pycache__/
+demo/audio/
